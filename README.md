@@ -43,7 +43,7 @@ outdoor equipment retailer.
 
 ## Project 2: Exploratory Data Analysis
 
-[View Project](Luke_Tollenaar_PJ2%20%281%29.html)
+[View Project](BANA308_Project%202.ipynb)
 
 Analyzed a bike retailer's dataset containing 113,036
 sales records and 15 original variables.
@@ -63,7 +63,7 @@ revenue, profitability and product performance.
 
 ## Project 3: Customer Segmentation and Churn Prediction
 
-[View Project](BANA308_Project3_Luke_Tollenaar%20%281%29.html)
+[View Project](BANA308_Project3.ipynb)
 
 Applied supervised and unsupervised machine learning
 to a simulated telecommunications dataset containing
@@ -100,7 +100,7 @@ training dataset, not an independent test set.
 
 ## Project 4: Electricity Bill Prediction
 
-[View Project](BANA308_Project4_Regression%20%281%29.html)
+[View Project](BANA308_Project4_Regression.ipynb)
 
 Developed a multiple linear regression model to
 predict monthly household electricity bills using
